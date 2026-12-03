@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Beyond Marketing — Responsive Breakpoints
+   Desktop: >=1440px | Laptop: 1024-1439px | Tablet: 768-1023px | Mobile: 320-767px
+   ========================================================================== */
+
+/* Laptop (1024px - 1279px) */
+@media (max-width: 1279px) {
+  :root {
+    --section-py: 80px;
+  }
+
+  .container {
+    padding: 0 28px;
+  }
+
+  .nav-list {
+    gap: 20px;
+  }
+
+  .hero-grid {
+    gap: 40px;
+  }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+  :root {
+    --section-py: 68px;
+  }
+
+  .primary-nav {
+    display: none;
+  }
+
+  .header-actions .btn {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .hero-section {
+    padding: 48px 0 68px;
+  }
+
+  .hero-grid,
+  .section-grid-2col,
+  .coverage-grid,
+  .process-layout,
+  .achievement-highlight-grid,
+  .case-study-body,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .industries-grid,
+  .case-studies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .achievement-meta {
+    padding-left: 0;
+    padding-top: 20px;
+    border-left: 0;
+    border-top: 1px solid var(--border-light);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+/* Mobile (320px - 767px) */
+@media (max-width: 767px) {
+  :root {
+    --header-height: 70px;
+    --section-py: 56px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .brand-logo img {
+    width: 201px;
+    height: auto;
+  }
+
+  .hero-section {
+    padding: 36px 0 56px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.75rem, 7vw, 2.15rem);
+  }
+
+  .btn {
+    white-space: normal;
+    text-align: center;
+    padding: 13px 18px;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-meta-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .hero-meta-divider {
+    display: none;
+  }
+
+  .expertise-grid,
+  .industries-grid,
+  .case-studies-grid,
+  .metrics-grid,
+  .testimonials-grid,
+  .pillars-grid,
+  .form-row-2,
+  .region-list,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-card,
+  .metric-card,
+  .testimonial-card,
+  .inquiry-form-editorial,
+  .process-detail-panel,
+  .achievement-highlight {
+    padding: 24px 20px;
+  }
+
+  .process-step-btn {
+    padding: 14px 16px;
+  }
+
+  .detail-stage-title {
+    font-size: 1.4rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+/* Small Mobile (<= 439px) */
+@media (max-width: 439px) {
+  .market-checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small Mobile (<= 380px) */
+@media (max-width: 380px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .brand-logo img {
+    width: 178px;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+  }
+}

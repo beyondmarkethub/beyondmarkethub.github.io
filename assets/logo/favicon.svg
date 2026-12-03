@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Beyond Marketing Mark">
+  <rect width="64" height="64" rx="4" fill="#101F38"/>
+  <!-- Architectural expansion grid & directional connectivity nodes -->
+  <path d="M16 46V18h14c5.523 0 10 4.477 10 10 0 3.314-1.613 6.252-4.095 8.074C39.555 37.657 42 41.298 42 45.5V46H16z" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="miter"/>
+  <line x1="16" y1="32" x2="35" y2="32" stroke="#FFFFFF" stroke-width="3.2"/>
+  <circle cx="48" cy="18" r="4.5" fill="#F49A42"/>
+  <path d="M36 24L45 19" stroke="#F49A42" stroke-width="2.5" stroke-linecap="square"/>
+</svg>
